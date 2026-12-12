@@ -10,32 +10,23 @@ platforms:
     - id: "toutiao"
       name: "今日头条"
       expected_domain: "toutiao.com"
-    - id: "baidu"
+    - id: "weibo"
       name: "微博热搜"
       expected_domain: "weibo.com"
 
 rss:
   enabled: true
   feeds:
-    - id: "gov-policy"
-      name: "国务院最新政策"
-      url: "https://rsshub.rssforever.com/gov/zhengce/zuixin"
     - id: "cctv-xwlb"
       name: "新闻联播"
       url: "https://rsshub.rssforever.com/cctv/xwlb"
-    - id: "lahongsang"
-      name: "拉宏桑"
-      url: "https://rsshub.rssforever.com/bilibili/user/dynamic/470219369"
-    - id: "bank-weibo"
-      name: "Bank"
-      url: "https://rsshub.rssforever.com/weibo/search/hot/BankArtit"
 
 filter:
   method: "ai"
 
 ai:
   enabled: true
-  model: "deep/deepseek-chat"
+  model: "deepseek-chat"
   api_key: "sk-e73ff*****ee2c"
   api_base: "https://api.deepseek.com"
 
@@ -45,4 +36,4 @@ email:
   smtp_port: 465
   sender: "17793334260@163.com"
   password: "FFWzj3BF2U5pZfHZ"
-  receiver: "17793334260@163.com"
+  receiver: "17793334260@qq.com"
