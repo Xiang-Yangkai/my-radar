@@ -25,11 +25,11 @@ filter:
   method: "ai"
 
 ai:
+ ai:
   enabled: true
-  model: "deepseek-chat"
+  model: "deepseek/deepseek-chat"
   api_key: "sk-e73ff*****ee2c"
   api_base: "https://api.deepseek.com"
-
 email:
   enabled: true
   smtp_server: "smtp.163.com"
