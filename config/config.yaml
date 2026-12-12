@@ -5,7 +5,7 @@ schedule:
   enabled: false
 
 platforms:
-  enabled: flase
+  enabled: false
   sources:
     - id: "toutiao"
       name: "今日头条"
@@ -27,7 +27,7 @@ filter:
 ai:
   enabled: true
   model: "deepseek/deepseek-chat"
-  api_key: "sk-e73ff*****ee2c"
+  api_key: "sk-883fd98be9cd492798d27c496f6d2fd4"
   api_base: "https://api.deepseek.com"
 email:
   enabled: true
