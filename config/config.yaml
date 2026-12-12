@@ -25,7 +25,6 @@ filter:
   method: "ai"
 
 ai:
- ai:
   enabled: true
   model: "deepseek/deepseek-chat"
   api_key: "sk-e73ff*****ee2c"
