@@ -11,8 +11,8 @@ platforms:
       name: "今日头条"
       expected_domain: "toutiao.com"
     - id: "baidu"
-      name: "百度热搜"
-      expected_domain: "baidu.com"
+      name: "微博热搜"
+      expected_domain: "weibo.com"
 
 rss:
   enabled: true
@@ -36,13 +36,13 @@ filter:
 ai:
   enabled: true
   model: "deepseek-chat"
-  api_key: "【在这里填你的sk开头Key】"
+  api_key: "sk-e73ff*****ee2c"
   api_base: "https://api.deepseek.com"
 
 email:
   enabled: true
   smtp_server: "smtp.163.com"
   smtp_port: 465
-  sender: "【你的163邮箱@163.com】"
-  password: "【你的163授权码】"
-  receiver: "【你的163邮箱@163.com】"
+  sender: "17793334260@163.com"
+  password: "FFWzj3BF2U5pZfHZ"
+  receiver: "17793334260@163.com"
