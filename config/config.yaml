@@ -87,56 +87,38 @@ schedule:
 # enabled: 可选，默认 true
 # max_age_days: 可选，覆盖全局 freshness_filter.max_age_days
 # ===============================================================
-rss:
-  enabled: true                       # 是否启用 RSS 抓取（true=启用, false=关闭）
+  rss:
+    enabled: true
+    feeds:
+      # ===== 国家政策与外交 =====
+      - id: "gov-policy"
+        name: "国务院最新政策"
+        url: "https://rsshub.rssforever.com/gov/zhengce/zuixin"
+      - id: "cctv-xwlb"
+        name: "新闻联播"
+        url: "https://rsshub.rssforever.com/cctv/xwlb"
+      - id: "mfa-news"
+        name: "外交部新闻"
+        url: "https://rsshub.rssforever.com/gov/mfa/news"
 
-  # 文章新鲜度过滤（过滤超龄旧文章，避免重复推送）
-  # 仅在推送阶段过滤，所有文章仍会存入数据库
-  freshness_filter:
-    enabled: true                     # 是否启用新鲜度过滤（true=启用, false=关闭）
+      # ===== AI 与科技 =====
+      - id: "aibase-daily"
+        name: "AIbase 每日精选"
+        url: "https://rsshub.rssforever.com/aibase/daily"
 
-    max_age_days: 1                   # 最大文章年龄（天）
-                                      # - 正整数：只推送 N 天内的文章
-                                      # - 0：禁用过滤，推送所有文章
-
-  # 单个 feed 可配置 max_age_days 覆盖全局设置：
-  # - 不配置：使用全局 freshness_filter.max_age_days（默认 3 天）
-  # - 正整数：覆盖全局设置，只推送此天数内的文章
-  # - 0：禁用此频道的新鲜度过滤，推送所有文章
-  feeds:
-  feeds:
-    # ===== 国家政策与外交（最高优先级） =====
-    - id: "gov-policy"
-      name: "国务院最新政策"
-      url: "https://rsshub.rssforever.com/gov/zhengce/zuixin"
-    - id: "cctv-xwlb"
-      name: "新闻联播"
-      url: "https://rsshub.rssforever.com/cctv/xwlb"
-    - id: "mfa-news"
-      name: "外交部新闻"
-      url: "https://rsshub.rssforever.com/gov/mfa/news"
-
-    # ===== B站 UP 主动态 =====
-    - id: "lahongsang"
-      name: "拉宏桑"
-      url: "https://rsshub.rssforever.com/bilibili/user/dynamic/470219369"
-    - id: "caiti-xiaocui"
-      name: "菜腿小崔"
-      url: "https://rsshub.rssforever.com/bilibili/user/dynamic/3493116995412186"
-
-    # ===== 明星微博动态 =====
-    - id: "bank-weibo"
-      name: "Bank 动态"
-      url: "https://rsshub.rssforever.com/weibo/search/hot/BankArtit"
-    - id: "copter-weibo"
-      name: "Copter 动态"
-      url: "https://rsshub.rssforever.com/weibo/search/hot/Copterntp"
-        # 自定义源示例
-    # - id: "custom-feed"
-    #   name: "自定义源"
-    #   url: "https://example.com/feed.xml"
-    #   enabled: false
-    #   max_age_days: 0               # 示例：禁用过滤，推送所有文章
+      # ===== B站 UP 主与明星 =====
+      - id: "lahongsang"
+        name: "拉宏桑"
+        url: "https://rsshub.rssforever.com/bilibili/user/dynamic/470219369"
+      - id: "caiti-xiaocui"
+        name: "菜腿小崔"
+        url: "https://rsshub.rssforever.com/bilibili/user/dynamic/3493116995412186"
+      - id: "bank-weibo"
+        name: "Bank 动态"
+        url: "https://rsshub.rssforever.com/weibo/search/hot/BankArtit"
+      - id: "copter-weibo"
+        name: "Copter 动态"
+        url: "https://rsshub.rssforever.com/weibo/search/hot/Copterntp"
 
 
 # ===============================================================
