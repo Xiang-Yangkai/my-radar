@@ -5,7 +5,7 @@ schedule:
   enabled: false
 
 platforms:
-  enabled: true
+  enabled: flase
   sources:
     - id: "toutiao"
       name: "今日头条"
