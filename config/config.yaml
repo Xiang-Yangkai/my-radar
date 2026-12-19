@@ -25,9 +25,10 @@ filter:
   method: "ai"
 
 ai:
-  enabled: true
+  enabled: flase
+  
   model: "deepseek/deepseek-chat"
-  api_key: "sk-883fd98be9cd492798d27c496f6d2fd4"
+  api_key: 
   api_base: "https://api.deepseek.com"
 email:
   enabled: true
